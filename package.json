@@ -31,19 +31,20 @@
     "url": "git+https://github.com/hildjj/minus-h.git"
   },
   "dependencies": {
-    "@cto.af/linewrap": "5.0.0"
+    "@cto.af/linewrap": "5.0.2"
   },
   "devDependencies": {
-    "@cto.af/eslint-config": "7.0.3",
-    "@types/node": "^26.6.5",
+    "@cto.af/eslint-config": "7.0.6",
+    "@cto.af/ncurc": "^0.0.3",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.13.0",
+    "eslint": "^10.15.0",
     "superc8": "^12.7.0",
     "typedoc": "^0.28.20",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.71.2"
+    "typescript-eslint": "^8.74.0"
   },
-  "packageManager": "pnpm@12.14.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=22"
   }
